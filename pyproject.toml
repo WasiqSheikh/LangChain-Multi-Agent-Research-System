@@ -1,0 +1,18 @@
+[project]
+name = "langchain-multi-agent-research-system"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-groq>=1.2.1",
+    "lxml>=6.2.1",
+    "python-dotenv>=1.2.4",
+    "readability-lxml>=0.9",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "streamlit>=1.68.0",
+    "tavily-python>=0.8.5",
+    "trafilatura>=2.4.0",
+]
